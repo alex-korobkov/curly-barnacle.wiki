@@ -1,4 +1,4 @@
-# # # # Welcome to the curly-barnacle wiki!
+### Welcome to the curly-barnacle wiki!
 
 Hello!
 
