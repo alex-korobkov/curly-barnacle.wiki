@@ -2,7 +2,7 @@
 
 Hello!
 
-This is example of external UML drawing provided by <pantum.com>
+This is example of external UML drawing provided by <http://pantum.com>
 
 ![](http://plantuml.com:80/plantuml/png/yqZDoSbNqBLJ2CyloacnKiXDBIvEJ4y50000)
 
